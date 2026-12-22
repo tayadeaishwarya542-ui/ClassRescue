@@ -1,0 +1,2 @@
+"""ClassRescue backend application package."""
+
